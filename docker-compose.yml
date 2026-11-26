@@ -18,6 +18,7 @@ services:
       retries: 10
 
   app:
+    image: ${APP_IMAGE:-ghada26/dotnet-mysql-app:latest}
     build:
       context: ./EmpApp
       dockerfile: Dockerfile
